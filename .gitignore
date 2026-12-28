@@ -1,0 +1,70 @@
+﻿# Virtual environments
+.venv/
+venv/
+venv-1/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw and processed datasets
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# Dataset archive
+CMAPSSData.zip
+
+# Model artefacts
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python environments
+.venv/
+venv/
+venv-1/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw datasets
+data/raw/*
+!data/raw/.gitkeep
+
+# Processed datasets
+data/processed/*
+!data/processed/.gitkeep
+
+# Dataset archive
+CMAPSSData.zip
+
+# Model artifacts
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
