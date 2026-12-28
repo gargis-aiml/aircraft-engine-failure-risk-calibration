@@ -1,0 +1,5 @@
+Subset,Train Observations,Train Engines,Test Observations,Test Engines,RUL Records,Train Min Cycle,Train Max Cycle,Mean Train Cycles,Min Engine Lifetime,Max Engine Lifetime,Sensor Count
+FD001,20631,100,13096,100,100,1,362,206.31,128,362,21
+FD002,53759,260,33991,259,259,1,378,206.76538461538462,128,378,21
+FD003,24720,100,16596,100,100,1,525,247.2,145,525,21
+FD004,61249,249,41214,248,248,1,543,245.97991967871485,128,543,21
