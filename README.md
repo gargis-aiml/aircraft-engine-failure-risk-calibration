@@ -51,3 +51,7 @@ The API processes the engine's historical observations, generates engineered fea
 The interactive documentation URL above is a local development endpoint. It becomes accessible only after the API has been started on the user's machine. It is not a publicly hosted API.
 
 The underlying model was developed and evaluated using NASA's C-MAPSS simulated turbofan engine degradation benchmark. Predictions are intended for research and demonstration, not direct operational maintenance decisions.
+
+The pipeline details for business users is stored in docs/Aircraft Engine Failure Risk - Business Pipeline Guide.docx
+
+It gives a non-technical reviewer a way to understand the business purpose of thsi repository and the complete journey without having to read my Python code.
