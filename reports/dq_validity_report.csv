@@ -1,0 +1,9 @@
+subset,split,non_positive_engine_ids,non_positive_cycles,non_integer_engine_ids,non_integer_cycles,negative_sensor_values
+FD001,train,0,0,0,0,0
+FD002,train,0,0,0,0,0
+FD003,train,0,0,0,0,0
+FD004,train,0,0,0,0,0
+FD001,test,0,0,0,0,0
+FD002,test,0,0,0,0,0
+FD003,test,0,0,0,0,0
+FD004,test,0,0,0,0,0

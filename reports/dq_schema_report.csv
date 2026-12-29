@@ -1,0 +1,9 @@
+subset,split,row_count,column_count,expected_column_count,column_count_ok,column_names_ok,non_numeric_columns
+FD001,train,20631,26,26,True,True,[]
+FD002,train,53759,26,26,True,True,[]
+FD003,train,24720,26,26,True,True,[]
+FD004,train,61249,26,26,True,True,[]
+FD001,test,13096,26,26,True,True,[]
+FD002,test,33991,26,26,True,True,[]
+FD003,test,16596,26,26,True,True,[]
+FD004,test,41214,26,26,True,True,[]

@@ -1,0 +1,5 @@
+subset,negative_rul_count,engines_not_ending_at_zero,engines_with_non_monotonic_rul
+FD001,0,0,0
+FD002,0,0,0
+FD003,0,0,0
+FD004,0,0,0

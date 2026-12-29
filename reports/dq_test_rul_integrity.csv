@@ -1,0 +1,5 @@
+subset,unique_test_engines,rul_records,count_alignment_ok,missing_rul,negative_rul,non_integer_rul,min_rul,max_rul
+FD001,100,100,True,0,0,0,7,145
+FD002,259,259,True,0,0,0,6,194
+FD003,100,100,True,0,0,0,6,145
+FD004,248,248,True,0,0,0,6,195

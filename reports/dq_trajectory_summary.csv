@@ -1,0 +1,9 @@
+subset,split,engine_count,mean_observations,min_observations,max_observations,engines_starting_at_cycle_1,contiguous_trajectories
+FD001,test,100,130.96,31,303,100,100
+FD001,train,100,206.31,128,362,100,100
+FD002,test,259,131.24,21,367,259,259
+FD002,train,260,206.77,128,378,260,260
+FD003,test,100,165.96,38,475,100,100
+FD003,train,100,247.2,145,525,100,100
+FD004,test,248,166.19,19,486,248,248
+FD004,train,249,245.98,128,543,249,249
