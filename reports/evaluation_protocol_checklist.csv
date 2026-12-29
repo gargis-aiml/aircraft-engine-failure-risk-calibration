@@ -1,0 +1,8 @@
+control,status
+Engine-level train/validation split,"Used in baseline, XGBoost and MLP notebooks"
+Test RUL excluded from predictors,Yes; used only to construct final-cycle labels
+Preprocessing fitted on training partition,Yes; baseline and MLP use pipelines
+Dedicated calibration partition,Yes; Notebook 07
+Validation and test evaluation units distinguished,Yes
+Business costs labelled as assumptions,Yes; Notebook 09
+Cross-subset generalisation established,No; current benchmark is FD001 only
