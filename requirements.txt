@@ -1,0 +1,28 @@
+# Core data processing
+numpy>=1.26,<3
+pandas>=2.1,<3
+scipy>=1.11,<2
+
+# Machine learning and model persistence
+scikit-learn>=1.4,<2
+xgboost>=2.0,<4
+joblib>=1.3,<2
+
+# Exploratory analysis and visualisation
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+
+# Model explainability
+shap>=0.45,<1
+
+# API
+fastapi>=0.110,<1
+uvicorn[standard]>=0.27,<1
+pydantic>=2.6,<3
+
+# Notebooks and development
+jupyterlab>=4.0,<5
+ipykernel>=6.29,<7
+
+# Testing
+pytest>=8.0,<10
